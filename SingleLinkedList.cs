@@ -132,32 +132,6 @@ namespace Laba_2_SingleLinkedList_Part1
             }
         }
 
-        public void Create2(int[] id, string[] title, string[] author, int[] year)
-        {
-            Node p;
-            Node last;
-
-            int arrLengths = id.Length;
-
-            if (id.Length == 0 || title.Length == 0 || author.Length == 0 || year.Length == 0)
-                throw new Exception("Массивы не должны быть пустыми");
-
-            if (id.Length != arrLengths || title.Length != arrLengths ||
-                author.Length != arrLengths || year.Length != arrLengths)
-                throw new Exception("Массивы должны быть одной длины");
-
-            first = new Node(id[0], title[0], author[0], year[0]);
-            last = first;
-
-            for (int i = 1; i < arrLengths; i++)
-            {
-                p = new Node(id[i], title[i], author[i], year[i]);
-                last.Link = p;
-                last = p;
-            }
-
-        }
-
         public void DeleteFirst()
         {
             if (first != null) first = first.Link;

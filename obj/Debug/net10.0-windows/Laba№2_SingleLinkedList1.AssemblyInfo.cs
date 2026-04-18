@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Laba№2_SingleLinkedList1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59afece9e9958a238ea64edfe755058e6023c751")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdf74f589a0cd78260759805aeba23df12b976d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Laba№2_SingleLinkedList1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Laba№2_SingleLinkedList1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
