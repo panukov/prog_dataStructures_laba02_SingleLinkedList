@@ -35,7 +35,6 @@ C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba�
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba№2_SingleLinkedList1.pdb
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba№2_SingleLinkedList1.genruntimeconfig.cache
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\ref\Laba№2_SingleLinkedList1.dll
-C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.AddBook.resources
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.DeleteAtAny.resources
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.DeleteAtEnd.resources
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.DeleteAtStart.resources
@@ -43,3 +42,4 @@ C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba�
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.DestroyList.resources
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.FindByName.resources
 C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba_2_SingleLinkedList1.PrintAll.resources
+C:\Users\Nikolay\Desktop\лабы важное\прошедшие лабы\Laba№2_SingleLinkedList1\obj\Debug\net10.0-windows\Laba№2_SingleLinkedList1.sourcelink.json

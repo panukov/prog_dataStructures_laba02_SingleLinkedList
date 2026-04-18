@@ -23,26 +23,15 @@ namespace Laba_2_SingleLinkedList1
 
         private void FindBtn_Click(object sender, EventArgs e)
         {
-            dataGridView2.Rows.Clear();
+            SingleLinkedList foundBooks = _list.FindAll(titleBox.Text);
 
-            Node[] foundBooks = _list.FindAll(titleBox.Text);
-
-            if (foundBooks.Length > 0)
+            if (foundBooks.First != null)
             {
-                int position = 1;
-                for (int i = 0; i < foundBooks.Length; i++)
-                {
-                    dataGridView2.Rows.Add(
-                        position,
-                        foundBooks[i].Id,
-                        foundBooks[i].Title,
-                        foundBooks[i].Author,
-                        foundBooks[i].Year
-                    );
-                    position++;
-                }
+                dataGridView2.Rows.Clear();
+                foundBooks.FillDataGridView(dataGridView2);
                 dataGridView2.Visible = true;
             }
+            
             else
             {
                 MessageBox.Show("Книги не найдены!");

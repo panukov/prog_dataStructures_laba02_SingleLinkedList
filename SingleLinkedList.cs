@@ -275,31 +275,23 @@ namespace Laba_2_SingleLinkedList_Part1
             }
         }
 
-        public Node[] FindAll(string title)
+        public SingleLinkedList FindAll(string title)
         {
-            Node[] nodes = new Node[0];
+            SingleLinkedList result = new SingleLinkedList();
             Node p = first;
 
             while (p != null)
             {
                 if (p.Title == title)
                 {
-                    Node[] newArr = new Node[nodes.Length + 1];
-
-                    for (int i = 0; i < nodes.Length; i++)
-                    {
-                        newArr[i] = nodes[i];
-                    }
-
-                    newArr[nodes.Length] = p;
-
-                    nodes = newArr;
+                    result.InsertInEnd(p.Id, p.Title, p.Author, p.Year);
                 }
                 p = p.Link;
             }
 
-            return nodes;
+            return result;
         }
+
         public void Print()
         {
             Node p = first;
